@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="160" viewBox="0 0 560 160" role="img" aria-labelledby="title desc">
+  <title id="title">SANAD</title>
+  <desc id="desc">SANAD non-reserved legal support services</desc>
+  <g fill="none" fill-rule="evenodd">
+    <rect x="8" y="8" width="144" height="144" rx="38" fill="#173F3A"/>
+    <path d="M48 47h54l22 22v45c0 10-8 18-18 18H48c-10 0-18-8-18-18V65c0-10 8-18 18-18Z" fill="#FFFDF8"/>
+    <path d="M102 47v22h22" stroke="#EF7D57" stroke-width="8" stroke-linejoin="round"/>
+    <path d="m55 93 15 15 31-35" stroke="#1F675D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 118c22 16 55 21 83 6" stroke="#EF7D57" stroke-width="7" stroke-linecap="round"/>
+    <text x="178" y="91" fill="#173F3A" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="7">SANAD</text>
+    <rect x="181" y="108" width="332" height="3" rx="2" fill="#EF7D57"/>
+    <text x="180" y="137" fill="#5F726D" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.4">NON-RESERVED LEGAL SUPPORT</text>
+  </g>
+</svg>
